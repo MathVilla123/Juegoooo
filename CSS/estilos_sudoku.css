@@ -1,0 +1,93 @@
+.contenedor
+    {
+    width: 1100px;
+    background: white;
+    margin: 0 auto;
+    padding: 30px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-top: 150px;
+    border-radius: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+.contenedor table
+    {
+    margin-top: 30px;
+    margin-left:auto; 
+    margin-right:auto; 
+    text-align: center;
+    font-size: 24px;
+    border-collapse: separate;
+    border-spacing: 10px 5px;
+    }
+.no-contiene
+    {
+    width: 200px;
+    height: 200px;
+    background-color: #DFE8F1;
+    padding: 2px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    place-items: center;
+    }
+.contenedor-alternativa
+    {
+    display:flex;
+    justify-content: center; 
+    }
+.caja
+    {
+    width: 150px;
+    padding: 30px;
+    text-align: center;
+    font-size: 13px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(46, 61, 196);
+    border: 1px solid rgb(255, 255, 255);
+    cursor: pointer;
+    margin: 10px;
+    }
+
+.resultado
+{
+margin: 0 auto;
+width: 500px;
+background-color: #DFE8F1;
+color: #99AFC7;
+text-align: center;
+padding: 10px;
+border-radius: 5px;
+}
+
+.fondo
+{
+    background-image: url(https://us.123rf.com/450wm/elenavdovina/elenavdovina1705/elenavdovina170500008/77783707-ciencia-fondo-azul-iconos-de-contorno-monocromo-incons%C3%BAtil-vector-blanco-iconos-de-l%C3%ADnea-en.jpg?ver=6);
+}
+
+.btn {
+    padding: 10px 16px;
+    background: #0a89a0ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+    .centrar{
+    text-align: center;
+    color: black;
+}
+
+
+@media (min-width: 768px) {
+    .dos-columnas {
+        display: grid;
+        grid-template-columns: 20% 20% 20% 20% 20%;
+                column-gap: 1rem;
+                display: flex;
+                justify-content: center;
+                place-items: center;
+    }
+}

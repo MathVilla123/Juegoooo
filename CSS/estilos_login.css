@@ -1,0 +1,82 @@
+body
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image:url(https://previews.123rf.com/images/juliasoul/juliasoul2003/juliasoul200300285/143132030-virus-coronavirus-background-pattern-frame-with-outline-molecules-and-cells-viral-bacteria.jpg);
+    min-height: 100vh; /* Asegura que el body ocupe al menos toda la altura de la ventana */
+    display: flex; /* Convierte el body en un contenedor flex para centrar su contenido */
+    justify-content: center; /* Centra horizontalmente el contenido del body */
+    align-items: center; /* Centra verticalmente el contenido del body */
+    background-size: cover;
+}
+
+.contenedor
+{
+    width: 900px;
+    background-color: rgb(63, 71, 190);
+    border: 2px solid #ffffff; /* Borde verde */
+    border-radius: 10px; /* Bordes redondeados (opcional) */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra suave */
+    padding: 30px;
+    display: grid;
+    box-shadow: 10px 15px; color: rgba(0, 0, 0, 0.36);
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    
+
+}
+
+.titulo
+{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-shadow: #2ea3a3 1px 0 10px;
+}
+
+
+.parrafo{
+display: table-cell; /* Esto convierte a la celda en un contenedor de tabla */
+    vertical-align: middle; /* Alinea verticalmente los elementos */
+    text-align: center; /* Alinea horizontalmente */
+    padding: 0;
+}
+
+.logo{
+    text-align: left;
+}
+
+.imagen{
+position: fixed;
+        top: 10px;
+        left: 10px;
+          width: 150px; /* Opcional: ajusta el tamaño */
+          height: auto; /* Opcional: ajusta el tamaño */
+}
+
+
+.juego{
+    width: 350px;
+    background-color: rgb(44, 49, 119);
+    border: 2px solid #ffffff; /* Borde verde */
+    border-radius: 10px; /* Bordes redondeados (opcional) */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra suave */
+    padding: 30px;
+    display: grid;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.ij{
+        width: 350px;
+        height: auto;
+        max-width: 100%; 
+    max-height: 100%; 
+}
+
+
+    .centrar{
+    text-align: center;
+    color: black;
+}
